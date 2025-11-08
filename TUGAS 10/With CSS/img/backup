@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WarungNaik — Sistem Website untuk Warung</title>
+  <link rel="stylesheet" href="landing_page_with_native_css.css">
+
+
+  <style>
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background-color: #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-wrap .logo img {
+      width: 80px; 
+      height: 80px;
+      object-fit: contain;
+      border-radius: 12px; 
+    }
+
+    .brand-text h1 {
+      margin: 0;
+      font-size: 1.8rem;
+      color: #1a4dbb;
+      font-weight: 700;
+    }
+
+    .brand-text p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    .topnav {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .topnav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .topnav a:hover {
+      color: #1a4dbb;
+    }
+
+    .topnav .cta {
+      background-color: #1a4dbb;
+      color: #fff;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: 0.2s;
+    }
+
+    .topnav .cta:hover {
+      background-color: #153a93;
+    }
+  </style>
+</head>
+
+<body>
+
+  <a href="#main-content" class="skip-link">Lewati ke konten</a>
+
+  <div class="container">
+
+    <!-- HEADER / NAVBAR -->
+    <header class="header" role="banner" aria-label="Header">
+      <div class="brand-wrap">
+        <div class="logo">
+          <img src="logoWN.png" alt="Logo WarungNaik">
+        </div>
+        <div class="brand-text">
+          <h1>WarungNaik</h1>
+          <p>Sistem Website untuk Warung</p>
+        </div>
+      </div>
+
+      <nav class="topnav" role="navigation" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#fitur">Fitur</a>
+        <a href="#aboutus">About us</a>
+        <a href="#Ourteam">Our Team</a>
+        <a class="cta" href="#demo">Coba Demo Gratis</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+
+      <!-- SECTION 1: HOME / HERO -->
+      <section id="home" class="hero" aria-label="Hero">
+        <div class="hero-left">
+          <div class="eyebrow">Untuk Warung &amp; UMKM</div>
+          <h2 class="hero-title">Buat Warung Jadi Online dalam Hitungan Menit</h2>
+          <p class="lead">WarungNaik membantu warung kelontong kelola produk, terima pesanan, dan terintegrasi
+            pembayaran lokal — tanpa coding.</p>
+          <div class="hero-ctas">
+            <a class="btn-primary" href="#demo">Coba Demo Gratis</a>
+            <a class="btn-outline" href="#fitur">Lihat Fitur</a>
+          </div>
+        </div>
+
+        <aside class="preview" aria-hidden="true">
+          <div class="mock-header">
+            <div class="mock-title">Dashboard</div>
+            <div class="mock-sub">Preview</div>
+          </div>
+          <div class="screen" role="img" aria-label="Preview screenshot">
+            <img src="rice.png" alt="Preview Product Management WarungNaik" />
+          </div>
+          <div class="meta">
+            <div class="card">
+              <div class="card-title">Rekomendasi Produk</div>
+              <div class="card-sub">Beras • Rp. 18.000</div>
+            </div>
+            <div class="card small-card">
+              <div class="card-title">Kategori</div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- SECTION 2: FITUR -->
+      <section id="fitur" aria-label="Fitur WarungNaik">
+        <div class="benefits">
+          <div class="card">
+            <div class="icon" aria-hidden="true">📦</div>
+            <h3>Kelola Stok Otomatis</h3>
+            <p>Update stok realtime antar channel, kurangi oversell dan stok ganda.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">🧾</div>
+            <h3>Terima Pesanan Online</h3>
+            <p>Histori pesanan rapi, notifikasi otomatis, dan tracking pesanan mudah.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">💳</div>
+            <h3>Pembayaran Lokal</h3>
+            <p>Dukungan virtual account bank &amp; e-wallet populer di Indonesia.</p>
+          </div>
+        </div>
+
+        <div class="features">
+          <h3 class="features-title">Fitur Unggulan</h3>
+          <div class="features-list">
+            <div class="feature card">
+              <div class="ficon">⚙️</div>
+              <div><strong>Integrasi Pembayaran</strong><div class="fsub">VA &amp; E-wallet</div></div>
+            </div>
+            <div class="feature card">
+              <div class="ficon">🛒</div>
+              <div><strong>Kelola Produk</strong><div class="fsub">Tambah, edit, bulk import</div></div>
+            </div>
+            <div class="feature card">
+              <div class="ficon">📊</div>
+              <div><strong>Pelaporan</strong><div class="fsub">Laporan harian &amp; export CSV</div></div>
+            </div>
+            <div class="feature card">
+              <div class="ficon">⏱️</div>
+              <div><strong>Hemat Waktu</strong><div class="fsub">Workflow otomatis</div></div>
+            </div>
+            <div class="feature card">
+              <div class="ficon">📱</div>
+              <div><strong>Responsif Mobile</strong><div class="fsub">Kelola dari HP</div></div>
+            </div>
+            <div class="feature card">
+              <div class="ficon">⬇️</div>
+              <div><strong>Export CSV</strong><div class="fsub">Data siap analisis</div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="products">
+        <div class="container">
+          <h2 class="section-title">Produk Unggulan Kami</h2>
+          <p class="section-desc">Temukan berbagai produk terbaik yang kami sediakan untuk kebutuhan harian Anda.</p>
+      
+          <div class="product-grid">
+            <div class="product-card">
+              <img src="beras.jpeg" alt="Produk 1">
+              <h3>Beras Premium</h3>
+              <p>Beras pilihan kualitas tinggi untuk keluarga Anda.</p>
+            </div>
+            <div class="product-card">
+              <img src="minyak.jpg"  alt="Produk 2">
+              <h3>Minyak Goreng</h3>
+              <p>Minyak goreng sehat dan jernih.</p>
+            </div>
+            <div class="product-card">
+              <img src="gula.jpg"  alt="Produk 3">
+              <h3>Gula Pasir</h3>
+              <p>Gula murni manis alami, cocok untuk semua masakan.</p>
+            </div>
+            <div class="product-card">
+              <img src="kopi.jpeg"  alt="Produk 4">
+              <h3>Kopi Bubuk</h3>
+              <p>Kopi robusta pilihan dengan aroma khas.</p>
+            </div>
+            <div class="product-card">
+              <img src="teh.jpg" alt="Produk 5">
+              <h3>Teh Celup</h3>
+              <p>Teh harum dan menyegarkan untuk setiap waktu.</p>
+            </div>
+            <div class="product-card">
+              <img src="susu.jpeg"  alt="Produk 6">
+              <h3>Susu Bubuk</h3>
+              <p>Diperkaya kalsium dan vitamin untuk keluarga sehat.</p>
+            </div>
+            <div class="product-card">
+              <img src="mie.jpeg" alt="Produk 7">
+              <h3>Mie Instan</h3>
+              <p>Cepat saji dan lezat, pilihan praktis Anda.</p>
+            </div>
+            <div class="product-card">
+              <img src="sabuncuci.jpeg"  alt="Produk 8">
+              <h3>Sabun Cuci</h3>
+              <p>Membersihkan pakaian tanpa merusak serat.</p>
+            </div>
+            <div class="product-card">
+              <img src="telur.jpeg" alt="Produk 9">
+              <h3>Telur Ayam</h3>
+              <p>Telur segar setiap hari dari peternak lokal.</p>
+            </div>
+            <div class="product-card">
+              <img src="air.jpeg"  alt="Produk 10">
+              <h3>Air Mineral</h3>
+              <p>Kesegaran alami untuk tubuh yang sehat.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+
+      <!-- SECTION 3: ABOUT US -->
+      <section id="aboutus" aria-label="Tentang Kami">
+        <h2>Tentang WarungNaik</h2>
+        <p>WarungNaik dibangun untuk membantu warung tradisional naik kelas dengan teknologi digital yang mudah digunakan.
+          Kami percaya setiap warung bisa punya sistem modern tanpa perlu biaya besar atau keahlian teknis.</p>
+      </section>
+
+      <!-- SECTION 4: OUR TEAM -->
+      <section id="Ourteam" aria-label="Tim Kami">
+        <h2>Tim Kami</h2>
+        <p>WarungNaik dikembangkan oleh tim kecil yang peduli pada digitalisasi UMKM. Kami terdiri dari desainer, pengembang, dan pegiat UMKM.</p>
+      </section>
+
+      <!-- SECTION 5: DEMO -->
+      <section id="demo" aria-label="Demo WarungNaik">
+        <h2 class="section-title">Demo WarungNaik</h2>
+        <p class="section-lead">Lihat alur kerja dari tambah produk hingga laporan penjualan dalam 60 detik.</p>
+        <div class="demo-box">
+          <div class="demo-player" aria-hidden="true">[Demo Carousel / Video Placeholder]</div>
+          <div class="demo-actions">
+            <a class="btn-primary" href="#demo">Coba Demo</a>
+            <a class="btn-outline" href="#fitur">Pelajari Fitur</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: TESTIMONIAL -->
+      <section id="testimoni" class="testimonials" aria-label="Testimoni Pengguna">
+        <div class="tcard">
+          <div class="thead">
+            <div class="avatar">S</div>
+            <div><div class="tname">Sari</div><div class="trole">Pemilik Warung</div></div>
+          </div>
+          <blockquote>"Sejak pakai WarungNaik, pesanan naik 30% dan stok lebih rapi. Dashboardnya simpel & gampang."</blockquote>
+        </div>
+        <div class="tcard">
+          <div class="thead">
+            <div class="avatar">D</div>
+            <div><div class="tname">Dono</div><div class="trole">Pemilik Warung</div></div>
+          </div>
+          <blockquote>"Tampilan friendly untuk pemula. Laporan jualan bisa saya ambil dengan sekali klik."</blockquote>
+        </div>
+        <div class="tcard">
+          <div class="thead">
+            <div class="avatar">C</div>
+            <div><div class="tname">Cindy</div><div class="trole">Pemilik Kelontong</div></div>
+          </div>
+          <blockquote>"Punya situs warung sendiri bikin usaha jadi lebih modern. Pesanan bisa diterima lewat HP."</blockquote>
+        </div>
+      </section>
+
+      <!-- SECTION 7: CTA -->
+      <section id="cta" class="cta" role="region" aria-label="CTA">
+        <div>
+          <h3>Bergabung di WarungNaik Sekarang!</h3>
+          <p class="cta-sub">Coba demo gratis atau hubungi kami untuk implementasi cepat.</p>
+        </div>
+        <div>
+          <a class="btn-primary" href="#demo">Coba Demo Gratis</a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site" role="contentinfo">
+      <p>© 2025 WarungNaik. All rights reserved — <a href="#privacy">Privacy</a></p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
